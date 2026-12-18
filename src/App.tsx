@@ -1,5 +1,6 @@
 import { Route, Routes } from 'react-router-dom'
 import NavBar from './components/NavBar'
+import Footer from './components/Footer'
 import Home from './pages/Home'
 import LinearEquations from './modules/algebra/LinearEquations'
 import TrigExplorer from './modules/trigonometry/TrigExplorer'
@@ -17,6 +18,7 @@ function App() {
         <Route path="/mensuration/shapes" element={<Mensuration3D />} />
         <Route path="/geometry/pythagoras" element={<Pythagoras />} />
       </Routes>
+      <Footer />
     </div>
   )
 }
